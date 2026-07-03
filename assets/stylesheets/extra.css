@@ -1,0 +1,151 @@
+/* ═══════════════════════════════════════════════════════
+   DBN Macroeconomic Analytics — MkDocs Custom Styles
+   ═══════════════════════════════════════════════════════ */
+
+/* ── Brand Colors ── */
+:root {
+  --dbn-primary: #6c35de;
+  --dbn-secondary: #009688;
+  --dbn-accent: #00bcd4;
+  --dbn-green: #4caf50;
+  --dbn-orange: #ff9800;
+  --dbn-red: #f44336;
+  --dbn-surface: rgba(108, 53, 222, 0.05);
+}
+
+/* ── Hero Banner ── */
+.hero-banner {
+  background: linear-gradient(135deg, #1a0533 0%, #2d1065 50%, #0d3b47 100%);
+  border-radius: 16px;
+  padding: 3rem 2.5rem;
+  margin: 1.5rem 0 2.5rem;
+  border: 1px solid rgba(108, 53, 222, 0.3);
+  box-shadow: 0 8px 32px rgba(108, 53, 222, 0.2);
+}
+
+.hero-banner h2 {
+  color: #e8d5ff !important;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-banner p {
+  color: #c4b5e0 !important;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 700px;
+}
+
+/* ── Custom status colors ── */
+.green { color: var(--dbn-green) !important; }
+.orange { color: var(--dbn-orange) !important; }
+.red { color: var(--dbn-red) !important; }
+.yellow { color: #ffc107 !important; }
+
+/* ── Enhanced cards ── */
+.md-typeset .grid.cards > ul > li {
+  border: 1px solid rgba(108, 53, 222, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(108, 53, 222, 0.15);
+  border-color: rgba(108, 53, 222, 0.4);
+}
+
+/* ── Navigation enhancements ── */
+.md-nav__title {
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* ── Code blocks ── */
+.md-typeset pre > code {
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+/* ── Table enhancements ── */
+.md-typeset table:not([class]) {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.md-typeset table:not([class]) th {
+  background: linear-gradient(135deg, var(--dbn-primary), #4a2299);
+  color: white !important;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
+  background: linear-gradient(135deg, #4a2299, #2d1065);
+}
+
+/* ── Admonition customization ── */
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+/* ── Homepage metric badges ── */
+.metric-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--dbn-surface);
+  border: 1px solid rgba(108, 53, 222, 0.2);
+  border-radius: 6px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* ── Header ── */
+.md-header {
+  background: linear-gradient(135deg, #1a0533, #2d1065) !important;
+  box-shadow: 0 2px 16px rgba(108, 53, 222, 0.3);
+}
+
+/* ── Tab styling ── */
+.md-tabs__link--active {
+  font-weight: 600;
+}
+
+/* ── Search ── */
+.md-search__form {
+  border-radius: 8px;
+}
+
+/* ── Content max-width ── */
+.md-grid {
+  max-width: 1400px;
+}
+
+/* ── Mermaid diagrams ── */
+.mermaid svg {
+  border-radius: 8px;
+}
+
+/* ── Footer ── */
+.md-footer {
+  background: #0d0620;
+}
+
+/* ── Announcement bar ── */
+.md-banner {
+  background: linear-gradient(135deg, var(--dbn-primary), var(--dbn-secondary));
+  color: white;
+}
+
+/* ── Print styles ── */
+@media print {
+  .hero-banner {
+    background: #f5f5f5;
+    color: #000;
+  }
+}
